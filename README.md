@@ -9,6 +9,9 @@
 ---
 
 ## Project Overview
+The source data was obtained from the publicly available [Brazilian E-Commerce Public Dataset by Olist](https://www.kaggle.com/datasets/olistbr/brazilian-ecommerce) on Kaggle.
+
+Four relational datasets containing a combined 415,418 source records were selected, imported using Python and Pandas, profiled for data quality, and subsequently loaded into PostgreSQL for structured business analysis.
 
 This project analyzes real-world transactional data from the Olist Brazilian E-Commerce dataset to evaluate financial performance, customer behavior, and operational efficiency.
 
